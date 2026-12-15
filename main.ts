@@ -1,10 +1,15 @@
-// PASAR MALAM — 24 Levels · 180 Differences · 4 Modes
-// Spot-the-difference across 12 hand-painted Indonesian scenes, visited
-// twice for 24 campaign levels. Campaign / Timed 90s / Endless / Daily,
-// combo scoring, hints, procedural WebAudio, keyboard cursor.
-// This program copies game/ and screenshots/ to the output directory and
-// writes dossier.json with the vendored make.fun library (buildDossier),
-// as the kit requires. Serve locally with `node serve.ts`.
+// PASAR MALAM — 24 Levels · 180 Differences · 4 Modes.
+// Spot-the-difference across twelve hand-painted Indonesian scenes, each
+// visited twice at a different hour: pasar malam, sawah terasering,
+// pelabuhan, pantai, warung kopi, candi, pasar terapung, festival
+// layangan, bengkel batik, hutan hujan, kota tua and kebun teh.
+// Campaign, Timed 90s, Endless and Daily modes, combo scoring, pulsing
+// hints, procedural WebAudio and a keyboard cursor, all static files.
+// This program hands the game in: it copies game/ and screenshots/ to
+// the output directory and writes dossier.json with buildDossier from
+// the vendored make.fun library, exactly as the kit's gate rebuilds it.
+// Serve locally with `node serve.ts`, then open http://localhost:8080.
+// Outside the grader, MAKEFUN_OUTPUT_DIR stands in for /output.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';

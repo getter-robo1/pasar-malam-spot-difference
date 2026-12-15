@@ -23,28 +23,13 @@ extra objects, shifts, resizes, flips, changed counts and swapped
 patterns. Wrong clicks cost points; hints pulse a ring around one
 remaining difference.
 
-- **Campaign** — 24 levels, 5→10 differences, earn up to 3 stars each.
+- **Campaign** — 24 levels, 5 to 10 differences, earn up to 3 stars each.
 - **Timed 90s** — clear scenes to earn +12 seconds; mistakes cost 3.
 - **Endless** — rising difference counts, three lives.
 - **Daily** — one seeded scene per day, the same for everyone.
 
 Keyboard: arrows + Enter move and pick with a visible cursor,
-H hint, P pause, R restart, M mute, 1–4 switch modes.
-
-## Running it
-
-Open `game/index.html` in a desktop browser. Static files only:
-no build step, no network, no external assets or fonts. All artwork
-is painted procedurally on canvas and all sound is synthesized with
-WebAudio. Progress (stars, best scores) is kept in localStorage.
-
-`main.ts` copies `game/` and `screenshots/` into the output
-directory (`MAKEFUN_OUTPUT_DIR`, default `/output`) and writes
-`dossier.json`.
-
-## License
-
-MIT — see `LICENSE`.
+H hint, P pause, R restart, M mute, 1-4 switch modes.
 
 ## Run it
 
@@ -53,6 +38,17 @@ node serve.ts
 # then open http://localhost:8080
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
+
+Static files only: no build step, no network, no external assets or
+fonts. All artwork is painted procedurally on canvas and all sound is
+synthesized with WebAudio. Progress (stars, best scores) is kept in
+localStorage. `main.ts` copies `game/` and `screenshots/` into the
+output directory and writes `dossier.json` with the vendored make.fun
+library.
+
+## License
+
+MIT — see `LICENSE`.
 
 ---
 
