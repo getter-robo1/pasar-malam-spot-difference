@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "query": "?shot=cover&seed=1"
+  },
+  {
+    "name": "2-hint.jpg",
+    "query": "?shot=hint&seed=1"
+  },
+  {
+    "name": "3-timed.jpg",
+    "query": "?shot=timed&seed=1"
+  },
+  {
+    "name": "4-level-map.jpg",
+    "query": "?shot=map&seed=1"
+  }
+]

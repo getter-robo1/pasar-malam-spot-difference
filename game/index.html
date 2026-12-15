@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PASAR MALAM — Spot the Difference · 24 Levels · 180 Differences</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏮</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">
+      <h1>PASAR&nbsp;MALAM</h1>
+      <p>Spot the difference · Indonesia</p>
+    </div>
+    <nav id="mode-tabs" aria-label="Game mode">
+      <button data-mode="campaign" class="mode-tab active">1 Campaign</button>
+      <button data-mode="timed" class="mode-tab">2 Timed 90s</button>
+      <button data-mode="endless" class="mode-tab">3 Endless</button>
+      <button data-mode="daily" class="mode-tab">4 Daily</button>
+    </nav>
+    <div id="hud-stats">
+      <div class="stat"><span class="stat-label">Score</span><span id="hud-score" class="stat-value">0</span></div>
+      <div class="stat"><span class="stat-label">Combo</span><span id="hud-combo" class="stat-value">×1</span></div>
+      <div class="stat"><span class="stat-label">Time</span><span id="hud-time" class="stat-value">0:00</span></div>
+    </div>
+  </header>
+
+  <div id="timer-track"><div id="timer-bar"></div></div>
+
+  <main id="stage">
+    <section class="panel-wrap">
+      <div class="panel-label"><span id="label-left">Original</span><span id="level-name">Level 1 · Pasar Malam</span></div>
+      <canvas id="panel-left" width="620" height="680" aria-label="Original picture. Click a difference."></canvas>
+    </section>
+
+    <div id="center-rail">
+      <div id="left-counter"><span id="left-number">5</span><span id="left-word">LEFT</span></div>
+      <div id="found-dots" aria-label="Differences found"></div>
+      <button id="btn-hint" class="rail-btn accent">Hint <kbd>H</kbd></button>
+      <button id="btn-map" class="rail-btn">Level map</button>
+      <button id="btn-pause" class="rail-btn">Pause <kbd>P</kbd></button>
+      <button id="btn-restart" class="rail-btn">↻ Restart <kbd>R</kbd></button>
+      <button id="btn-mute" class="rail-btn">Sound <kbd>M</kbd></button>
+      <div id="rail-badge">24 LEVELS<br>180 DIFFS<br>4 MODES</div>
+    </div>
+
+    <section class="panel-wrap">
+      <div class="panel-label"><span id="label-right">Changed</span><span id="mistakes-label">Mistakes 0</span></div>
+      <canvas id="panel-right" width="620" height="680" aria-label="Changed picture. Click a difference."></canvas>
+    </section>
+  </main>
+
+  <footer id="bottombar">
+    <p id="message">Click a spot that changed — on either picture.</p>
+    <p id="keys-help">Arrows + Enter: keyboard cursor · H hint · P pause · R restart · 1–4 modes</p>
+  </footer>
+
+  <div id="overlay" class="hidden">
+    <div id="overlay-card">
+      <h2 id="overlay-title">Level complete!</h2>
+      <div id="overlay-stars">★★★</div>
+      <p id="overlay-body"></p>
+      <div id="level-grid" class="hidden"></div>
+      <div id="overlay-actions">
+        <button id="btn-overlay-primary" class="big-btn accent">Next level →</button>
+        <button id="btn-overlay-secondary" class="big-btn">Level map</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
